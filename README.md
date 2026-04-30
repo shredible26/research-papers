@@ -11,6 +11,6 @@ knowledge synthesis in enterprise AI. Covers RAG failure modes, knowledge graphs
 GraphRAG, the five-layer synthesis architecture, and the role of MCP in making 
 context engineering scalable.
 
-[📄 Read the paper (PDF)](./context-engineering-2026.pdf)
+[📄 Read the paper (PDF)](./How_Context_Engineering_is_Replacing_Search_Engineering_by_Shrey_Varma.pdf)
 
 ---
